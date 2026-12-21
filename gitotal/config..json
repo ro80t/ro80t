@@ -1,0 +1,9 @@
+{
+  "$schema": "https://gitotal.com/schema/github.json",
+  "accounts": [
+    {
+      "type": "gitlab",
+      "username": "ro80t"
+    }
+  ]
+}
