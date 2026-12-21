@@ -4,6 +4,10 @@
     {
       "type": "gitlab",
       "username": "ro80t"
+    },
+    {
+      "type": "codeberg",
+      "username": "ro80t"
     }
   ]
 }
